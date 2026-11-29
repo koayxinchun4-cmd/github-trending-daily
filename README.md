@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-11-28
+## Latest: 2026-11-29
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | C++ | ⭐1518 | Free open-source KVM software to share one keyboard and mouse across multiple Wi |
-| 2 | [riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | C++ | ⭐1517 | Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency |
-| 3 | [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | Haskell | ⭐1509 | Free open-source keyboard remapping software for Windows with custom layouts, pr |
-| 4 | [Pixel679-cmyk/windows-titlebar-blur-customizer](https://github.com/Pixel679-cmyk/windows-titlebar-blur-customizer) | C++ | ⭐1509 | Customize Windows 10 and 11 title bar effects with Aero, Acrylic, Mica and advan |
-| 5 | [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | C++ | ⭐1503 | Fast, free Windows image viewer with photo browsing, editing, folder management, |
-| 6 | [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | Python | ⭐1499 | Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and o |
-| 7 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | C# | ⭐1497 | Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effe |
-| 8 | [Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager) | C# | ⭐1490 | Free open-source clipboard manager for Windows with cross-device sync, clipboard |
-| 9 | [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | C# | ⭐1422 | Free open-source Git GUI client for Windows with visual commit history, branch m |
-| 10 | [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) | C++ | ⭐1322 | Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, p |
+| 1 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | C# | ⭐1808 | Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effe |
+| 2 | [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | Python | ⭐1777 | Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and o |
+| 3 | [Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager) | C# | ⭐1734 | Free open-source clipboard manager for Windows with cross-device sync, clipboard |
+| 4 | [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | Haskell | ⭐1668 | Free open-source keyboard remapping software for Windows with custom layouts, pr |
+| 5 | [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | C++ | ⭐1626 | Fast, free Windows image viewer with photo browsing, editing, folder management, |
+| 6 | [riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | C++ | ⭐1565 | Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency |
+| 7 | [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | C++ | ⭐1558 | Free open-source KVM software to share one keyboard and mouse across multiple Wi |
+| 8 | [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | C# | ⭐1432 | Free open-source Git GUI client for Windows with visual commit history, branch m |
+| 9 | [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) | C++ | ⭐1332 | Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, p |
+| 10 | [Loris-593/notebook-fan-control-windows](https://github.com/Loris-593/notebook-fan-control-windows) | C# | ⭐1287 | Free open-source Windows laptop fan control software with custom cooling profile |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-11-29](records/2026-11-29.md) | Leaf82770/windows-mica-backdrop-customizer | 1808 |
 | [2026-11-28](records/2026-11-28.md) | mist-8659/windows-mouse-keyboard-sharing-kvm | 1518 |
 | [2026-11-27](records/2026-11-27.md) | nexu-io/opengame | 2052 |
 | [2026-11-26](records/2026-11-26.md) | fxceless/victory-fork | 3248 |
