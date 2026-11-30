@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-11-29
+## Latest: 2026-11-30
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer) | C# | ⭐1808 | Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effe |
-| 2 | [quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor) | Python | ⭐1777 | Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and o |
-| 3 | [Codelab781/windows-clipboard-sync-manager](https://github.com/Codelab781/windows-clipboard-sync-manager) | C# | ⭐1734 | Free open-source clipboard manager for Windows with cross-device sync, clipboard |
-| 4 | [hollow-445/windows-keyboard-manager](https://github.com/hollow-445/windows-keyboard-manager) | Haskell | ⭐1668 | Free open-source keyboard remapping software for Windows with custom layouts, pr |
-| 5 | [Quill400/windows-image-viewer](https://github.com/Quill400/windows-image-viewer) | C++ | ⭐1626 | Fast, free Windows image viewer with photo browsing, editing, folder management, |
-| 6 | [riveran0226/windows-explorer-blur-mica](https://github.com/riveran0226/windows-explorer-blur-mica) | C++ | ⭐1565 | Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency |
-| 7 | [mist-8659/windows-mouse-keyboard-sharing-kvm](https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm) | C++ | ⭐1558 | Free open-source KVM software to share one keyboard and mouse across multiple Wi |
-| 8 | [flint63-code/gitdesk-windows](https://github.com/flint63-code/gitdesk-windows) | C# | ⭐1432 | Free open-source Git GUI client for Windows with visual commit history, branch m |
-| 9 | [nocta1554/windows-video-downloader-gui](https://github.com/nocta1554/windows-video-downloader-gui) | C++ | ⭐1332 | Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, p |
-| 10 | [Loris-593/notebook-fan-control-windows](https://github.com/Loris-593/notebook-fan-control-windows) | C# | ⭐1287 | Free open-source Windows laptop fan control software with custom cooling profile |
+| 1 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | Go | ⭐1009 | Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 |
+| 2 | [oatraven/pro-tools-audio-x64](https://github.com/oatraven/pro-tools-audio-x64) | Python | ⭐680 | Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools |
+| 3 | [AttilaHuff/roblox-executor-x64](https://github.com/AttilaHuff/roblox-executor-x64) | Lua | ⭐645 | Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat H |
+| 4 | [elkar84/openxcom-windows-strategy-game](https://github.com/elkar84/openxcom-windows-strategy-game) | C++ | ⭐630 | Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-bas |
+| 5 | [chunkbuffer/gemma-3-local-ai-win64](https://github.com/chunkbuffer/gemma-3-local-ai-win64) | Python | ⭐626 | Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Ed |
+| 6 | [Kite725/doom-engine-windows](https://github.com/Kite725/doom-engine-windows) | C++ | ⭐621 | Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, adv |
+| 7 | [umbra527/windows-multi-store-game-launcher](https://github.com/umbra527/windows-multi-store-game-launcher) | TypeScript | ⭐618 | Free open-source Windows game launcher for Epic Games, GOG and Amazon Games libr |
+| 8 | [Willow-01409/windows-handheld-gaming-companion](https://github.com/Willow-01409/windows-handheld-gaming-companion) | C# | ⭐617 | Free open-source Windows handheld gaming utility with gyro controls, gamepad map |
+| 9 | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) | C | ⭐616 |  |
+| 10 | [Delta-0126/unity-game-modding-framework](https://github.com/Delta-0126/unity-game-modding-framework) | C# | ⭐614 | Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XN |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-11-30](records/2026-11-30.md) | Nwflower/Reims-Go | 1009 |
 | [2026-11-29](records/2026-11-29.md) | Leaf82770/windows-mica-backdrop-customizer | 1808 |
 | [2026-11-28](records/2026-11-28.md) | mist-8659/windows-mouse-keyboard-sharing-kvm | 1518 |
 | [2026-11-27](records/2026-11-27.md) | nexu-io/opengame | 2052 |
