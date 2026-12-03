@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-02
+## Latest: 2026-12-03
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | TypeScript | ⭐1160 | Open-source market event engine. Solana, Robinhood Chain, and file imports becom |
-| 2 | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) | C | ⭐884 |  |
-| 3 | [stonemillkeystone33/nsp-box-emulator-x64](https://github.com/stonemillkeystone33/nsp-box-emulator-x64) | Python | ⭐672 | NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, N |
-| 4 | [oatraven/pro-tools-audio-x64](https://github.com/oatraven/pro-tools-audio-x64) | Python | ⭐664 | Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools |
-| 5 | [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax) | TypeScript | ⭐631 | An <img> drop-in WebComponent that brings any photo to life with depth and paral |
-| 6 | [AttilaHuff/roblox-executor-x64](https://github.com/AttilaHuff/roblox-executor-x64) | Lua | ⭐629 | Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat H |
-| 7 | [egretprairie62787/solana-bot-cli](https://github.com/egretprairie62787/solana-bot-cli) | TypeScript | ⭐590 | Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana |
-| 8 | [tantivyassembly/american-truck-simulator-companion-x64](https://github.com/tantivyassembly/american-truck-simulator-companion-x64) | Python | ⭐576 | American Truck Simulator Companion, American Truck Simulator Companion Windows,  |
-| 9 | [douglas3554/uniswap-v4-mev-bot](https://github.com/douglas3554/uniswap-v4-mev-bot) | TypeScript | ⭐576 | Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 M |
-| 10 | [statorwander4815/reaper-daw](https://github.com/statorwander4815/reaper-daw) | Python | ⭐537 | Reaper Daw, Reaper Daw Windows, Reaper Daw, Reaper |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Rust | ⭐2447 | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo |
+| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | ⭐1478 | Run macOS applications on your Windows desktop, with a background runtime and in |
+| 3 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | HTML | ⭐1016 | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） |
+| 4 | [SandBar-developer/VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar) | Rust | ⭐322 | VIctory continued: a unified-memory / resizable-BAR memory model for running an  |
+| 5 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) | JavaScript | ⭐290 | 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix,  |
+| 6 | [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) | TypeScript | ⭐226 | A local-first family portal and 1920x1080 kitchen wall dashboard you can run any |
+| 7 | [RyouDYFZ/RecognizeMe](https://github.com/RyouDYFZ/RecognizeMe) | Swift | ⭐219 | Unlock your Mac with a glance👀 |
+| 8 | [TeacherPinpoint/LocalSend](https://github.com/TeacherPinpoint/LocalSend) | — | ⭐216 | Open-source AirDrop alternative. Encrypted device-to-device transfers over the l |
+| 9 | [ObsidianPacker/Stirling-PDF](https://github.com/ObsidianPacker/Stirling-PDF) | — | ⭐216 | Privacy-first PDF toolbox with 50+ tools: merge, split, compress, OCR, convert,  |
+| 10 | [cementostrichsport/Optimizer](https://github.com/cementostrichsport/Optimizer) | — | ⭐215 | Portable Windows tweaker: disable telemetry, manage services and startup, remove |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-03](records/2026-12-03.md) | wrong-nebula/forma | 2447 |
 | [2026-12-02](records/2026-12-02.md) | Wangdev0/ebti | 1160 |
 | [2026-11-30](records/2026-11-30.md) | Nwflower/Reims-Go | 1009 |
 | [2026-11-29](records/2026-11-29.md) | Leaf82770/windows-mica-backdrop-customizer | 1808 |
