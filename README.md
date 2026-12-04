@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-03
+## Latest: 2026-12-04
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Rust | ⭐2447 | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo |
-| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | ⭐1478 | Run macOS applications on your Windows desktop, with a background runtime and in |
-| 3 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | HTML | ⭐1016 | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） |
-| 4 | [SandBar-developer/VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar) | Rust | ⭐322 | VIctory continued: a unified-memory / resizable-BAR memory model for running an  |
-| 5 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) | JavaScript | ⭐290 | 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix,  |
-| 6 | [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) | TypeScript | ⭐226 | A local-first family portal and 1920x1080 kitchen wall dashboard you can run any |
-| 7 | [RyouDYFZ/RecognizeMe](https://github.com/RyouDYFZ/RecognizeMe) | Swift | ⭐219 | Unlock your Mac with a glance👀 |
-| 8 | [TeacherPinpoint/LocalSend](https://github.com/TeacherPinpoint/LocalSend) | — | ⭐216 | Open-source AirDrop alternative. Encrypted device-to-device transfers over the l |
-| 9 | [ObsidianPacker/Stirling-PDF](https://github.com/ObsidianPacker/Stirling-PDF) | — | ⭐216 | Privacy-first PDF toolbox with 50+ tools: merge, split, compress, OCR, convert,  |
-| 10 | [cementostrichsport/Optimizer](https://github.com/cementostrichsport/Optimizer) | — | ⭐215 | Portable Windows tweaker: disable telemetry, manage services and startup, remove |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Rust | ⭐7152 | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo |
+| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | ⭐2995 | Run macOS applications on your Windows desktop, with a background runtime and in |
+| 3 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | Python | ⭐1243 | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us |
+| 4 | [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) | — | ⭐849 |  |
+| 5 | [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) | Python | ⭐750 | Dictator for Windows: an AI agent for your PC that types what you say. Dictation |
+| 6 | [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) | Python | ⭐703 | Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单 |
+| 7 | [Kenzamn/lily](https://github.com/Kenzamn/lily) | HTML | ⭐451 |  |
+| 8 | [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) | Rust | ⭐385 | Lightweight native Discord client for Windows, Linux and macOS, written in Rust. |
+| 9 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) | JavaScript | ⭐343 | 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix,  |
+| 10 | [TeacherPinpoint/LocalSend](https://github.com/TeacherPinpoint/LocalSend) | — | ⭐215 | Open-source AirDrop alternative. Encrypted device-to-device transfers over the l |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-04](records/2026-12-04.md) | wrong-nebula/forma | 7152 |
 | [2026-12-03](records/2026-12-03.md) | wrong-nebula/forma | 2447 |
 | [2026-12-02](records/2026-12-02.md) | Wangdev0/ebti | 1160 |
 | [2026-11-30](records/2026-11-30.md) | Nwflower/Reims-Go | 1009 |
