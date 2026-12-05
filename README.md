@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-04
+## Latest: 2026-12-05
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Rust | ⭐7152 | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo |
-| 2 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | C++ | ⭐2995 | Run macOS applications on your Windows desktop, with a background runtime and in |
-| 3 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | Python | ⭐1243 | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us |
-| 4 | [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) | — | ⭐849 |  |
-| 5 | [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) | Python | ⭐750 | Dictator for Windows: an AI agent for your PC that types what you say. Dictation |
-| 6 | [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) | Python | ⭐703 | Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单 |
-| 7 | [Kenzamn/lily](https://github.com/Kenzamn/lily) | HTML | ⭐451 |  |
-| 8 | [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) | Rust | ⭐385 | Lightweight native Discord client for Windows, Linux and macOS, written in Rust. |
-| 9 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) | JavaScript | ⭐343 | 🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix,  |
-| 10 | [TeacherPinpoint/LocalSend](https://github.com/TeacherPinpoint/LocalSend) | — | ⭐215 | Open-source AirDrop alternative. Encrypted device-to-device transfers over the l |
+| 1 | [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) | — | ⭐1008 |  |
+| 2 | [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) | Python | ⭐817 | Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单 |
+| 3 | [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) | Python | ⭐757 | Dictator for Windows: an AI agent for your PC that types what you say. Dictation |
+| 4 | [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) | — | ⭐732 | Massachusetts Institute of Technology - Institute of AI. Free AI API: all top mo |
+| 5 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | — | ⭐722 | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent w |
+| 6 | [GTA-Vl-Port-PC/.github](https://github.com/GTA-Vl-Port-PC/.github) | — | ⭐713 | Grand Theft Auto VI takes players into the fictional state of Leonida, featuring |
+| 7 | [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) | Rust | ⭐526 | From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dep |
+| 8 | [viante-ai/free-face-recognition](https://github.com/viante-ai/free-face-recognition) | Python | ⭐456 | face recognition, face recognition sdk, face detection, face match, face attribu |
+| 9 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | JavaScript | ⭐377 | An Agent Skill for making pixel art games and animations |
+| 10 | [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) | HLSL | ⭐326 | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-05](records/2026-12-05.md) | MiniMax-AI/MiniMax-M4 | 1008 |
 | [2026-12-04](records/2026-12-04.md) | wrong-nebula/forma | 7152 |
 | [2026-12-03](records/2026-12-03.md) | wrong-nebula/forma | 2447 |
 | [2026-12-02](records/2026-12-02.md) | Wangdev0/ebti | 1160 |
