@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-05
+## Latest: 2026-12-06
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) | — | ⭐1008 |  |
-| 2 | [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) | Python | ⭐817 | Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单 |
-| 3 | [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) | Python | ⭐757 | Dictator for Windows: an AI agent for your PC that types what you say. Dictation |
-| 4 | [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) | — | ⭐732 | Massachusetts Institute of Technology - Institute of AI. Free AI API: all top mo |
-| 5 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | — | ⭐722 | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent w |
-| 6 | [GTA-Vl-Port-PC/.github](https://github.com/GTA-Vl-Port-PC/.github) | — | ⭐713 | Grand Theft Auto VI takes players into the fictional state of Leonida, featuring |
-| 7 | [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) | Rust | ⭐526 | From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dep |
-| 8 | [viante-ai/free-face-recognition](https://github.com/viante-ai/free-face-recognition) | Python | ⭐456 | face recognition, face recognition sdk, face detection, face match, face attribu |
-| 9 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | JavaScript | ⭐377 | An Agent Skill for making pixel art games and animations |
-| 10 | [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) | HLSL | ⭐326 | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l |
+| 1 | [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) | HLSL | ⭐4638 | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l |
+| 2 | [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) | — | ⭐1518 | Massachusetts Institute of Technology - Institute of AI. Free AI API: all top mo |
+| 3 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | — | ⭐1484 | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent w |
+| 4 | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | Lean | ⭐724 | Open collection of machine-checked mathematical and computer science formalizati |
+| 5 | [GTA-Vl-Port-PC/.github](https://github.com/GTA-Vl-Port-PC/.github) | — | ⭐713 | Grand Theft Auto VI takes players into the fictional state of Leonida, featuring |
+| 6 | [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) | Rust | ⭐712 | From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dep |
+| 7 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | JavaScript | ⭐710 | An Agent Skill for making pixel art games and animations |
+| 8 | [vercel-labs/tui](https://github.com/vercel-labs/tui) | TypeScript | ⭐465 | Fast terminal apps in TypeScript, compiled to native |
+| 9 | [viante-ai/free-face-recognition](https://github.com/viante-ai/free-face-recognition) | Python | ⭐455 | face recognition, face recognition sdk, face detection, face match, face attribu |
+| 10 | [coytx/gora](https://github.com/coytx/gora) | TypeScript | ⭐410 | A whole AI team. In one app, on your server. Made in Armenia and Russia. |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-06](records/2026-12-06.md) | gamingwithhomie/larp | 4638 |
 | [2026-12-05](records/2026-12-05.md) | MiniMax-AI/MiniMax-M4 | 1008 |
 | [2026-12-04](records/2026-12-04.md) | wrong-nebula/forma | 7152 |
 | [2026-12-03](records/2026-12-03.md) | wrong-nebula/forma | 2447 |
