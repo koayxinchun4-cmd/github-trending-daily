@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-06
+## Latest: 2026-12-07
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) | HLSL | ⭐4638 | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l |
-| 2 | [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) | — | ⭐1518 | Massachusetts Institute of Technology - Institute of AI. Free AI API: all top mo |
-| 3 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | — | ⭐1484 | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent w |
-| 4 | [google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers) | Lean | ⭐724 | Open collection of machine-checked mathematical and computer science formalizati |
-| 5 | [GTA-Vl-Port-PC/.github](https://github.com/GTA-Vl-Port-PC/.github) | — | ⭐713 | Grand Theft Auto VI takes players into the fictional state of Leonida, featuring |
-| 6 | [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) | Rust | ⭐712 | From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dep |
-| 7 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | JavaScript | ⭐710 | An Agent Skill for making pixel art games and animations |
-| 8 | [vercel-labs/tui](https://github.com/vercel-labs/tui) | TypeScript | ⭐465 | Fast terminal apps in TypeScript, compiled to native |
-| 9 | [viante-ai/free-face-recognition](https://github.com/viante-ai/free-face-recognition) | Python | ⭐455 | face recognition, face recognition sdk, face detection, face match, face attribu |
-| 10 | [coytx/gora](https://github.com/coytx/gora) | TypeScript | ⭐410 | A whole AI team. In one app, on your server. Made in Armenia and Russia. |
+| 1 | [larpcity/larp](https://github.com/larpcity/larp) | HLSL | ⭐9019 | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l |
+| 2 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | ⭐2235 | Game-Anything: Play Games. Learn Anything |
+| 3 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | C++ | ⭐1359 |  |
+| 4 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | PowerShell | ⭐887 | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on  |
+| 5 | [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) | TypeScript | ⭐623 | 小电视空降助手（Re 复活版？） |
+| 6 | [vercel-labs/tui](https://github.com/vercel-labs/tui) | TypeScript | ⭐609 | Fast terminal apps in TypeScript, compiled to native |
+| 7 | [PIE-xu/WCDuoGlass](https://github.com/PIE-xu/WCDuoGlass) | Objective-C | ⭐440 | 在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。 |
+| 8 | [coytx/gora](https://github.com/coytx/gora) | TypeScript | ⭐418 | A whole AI team. In one app, on your server. Made in Armenia and Russia. |
+| 9 | [suyash-singh101/fast-dpdfnet](https://github.com/suyash-singh101/fast-dpdfnet) | Python | ⭐369 | Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva |
+| 10 | [sai2fast/zword](https://github.com/sai2fast/zword) | Rust | ⭐331 | The reverse engineering engine built for AI agents. Decompile whole binaries in  |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-07](records/2026-12-07.md) | larpcity/larp | 9019 |
 | [2026-12-06](records/2026-12-06.md) | gamingwithhomie/larp | 4638 |
 | [2026-12-05](records/2026-12-05.md) | MiniMax-AI/MiniMax-M4 | 1008 |
 | [2026-12-04](records/2026-12-04.md) | wrong-nebula/forma | 7152 |
