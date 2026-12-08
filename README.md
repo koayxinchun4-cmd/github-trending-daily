@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-07
+## Latest: 2026-12-08
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [larpcity/larp](https://github.com/larpcity/larp) | HLSL | ⭐9019 | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l |
-| 2 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | ⭐2235 | Game-Anything: Play Games. Learn Anything |
-| 3 | [MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV) | C++ | ⭐1359 |  |
-| 4 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | PowerShell | ⭐887 | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on  |
-| 5 | [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) | TypeScript | ⭐623 | 小电视空降助手（Re 复活版？） |
-| 6 | [vercel-labs/tui](https://github.com/vercel-labs/tui) | TypeScript | ⭐609 | Fast terminal apps in TypeScript, compiled to native |
-| 7 | [PIE-xu/WCDuoGlass](https://github.com/PIE-xu/WCDuoGlass) | Objective-C | ⭐440 | 在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。 |
-| 8 | [coytx/gora](https://github.com/coytx/gora) | TypeScript | ⭐418 | A whole AI team. In one app, on your server. Made in Armenia and Russia. |
-| 9 | [suyash-singh101/fast-dpdfnet](https://github.com/suyash-singh101/fast-dpdfnet) | Python | ⭐369 | Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva |
-| 10 | [sai2fast/zword](https://github.com/sai2fast/zword) | Rust | ⭐331 | The reverse engineering engine built for AI agents. Decompile whole binaries in  |
+| 1 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | ⭐3499 | Game-Anything: Play Games. Learn Anything |
+| 2 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | PowerShell | ⭐1265 | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on  |
+| 3 | [sai2fast/zword](https://github.com/sai2fast/zword) | Rust | ⭐1152 | The reverse engineering engine built for AI agents. Decompile whole binaries in  |
+| 4 | [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) | Python | ⭐817 | The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code |
+| 5 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Rust | ⭐767 | Fast native Windows 10/11 command runner, smart web distiller, and MCP server in |
+| 6 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | — | ⭐753 | AI assistant and MCP bridge for Blender: chat with a local or cloud model that b |
+| 7 | [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) | — | ⭐617 | Free AI for Blender that edits only what you select: draw a region, pick faces o |
+| 8 | [peroroti1973/biomewright](https://github.com/peroroti1973/biomewright) | — | ⭐614 | <p align="center"<img src="docs/banner.png" alt="Biomewright banner" width="100% |
+| 9 | [righrasliastif1987/quadsmith](https://github.com/righrasliastif1987/quadsmith) | — | ⭐610 | <p align="center"<img src="docs/banner.png" alt="Quadsmith banner" width="100%"< |
+| 10 | [bigedpauprof1983/commonvault](https://github.com/bigedpauprof1983/commonvault) | — | ⭐597 | <p align="center"<img src="docs/banner.png" alt="Commonvault banner" width="100% |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-08](records/2026-12-08.md) | HKUDS/Game-Anything | 3499 |
 | [2026-12-07](records/2026-12-07.md) | larpcity/larp | 9019 |
 | [2026-12-06](records/2026-12-06.md) | gamingwithhomie/larp | 4638 |
 | [2026-12-05](records/2026-12-05.md) | MiniMax-AI/MiniMax-M4 | 1008 |
