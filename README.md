@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-08
+## Latest: 2026-12-09
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | JavaScript | ⭐3499 | Game-Anything: Play Games. Learn Anything |
-| 2 | [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) | PowerShell | ⭐1265 | Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on  |
-| 3 | [sai2fast/zword](https://github.com/sai2fast/zword) | Rust | ⭐1152 | The reverse engineering engine built for AI agents. Decompile whole binaries in  |
-| 4 | [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) | Python | ⭐817 | The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code |
-| 5 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | Rust | ⭐767 | Fast native Windows 10/11 command runner, smart web distiller, and MCP server in |
-| 6 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | — | ⭐753 | AI assistant and MCP bridge for Blender: chat with a local or cloud model that b |
-| 7 | [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) | — | ⭐617 | Free AI for Blender that edits only what you select: draw a region, pick faces o |
-| 8 | [peroroti1973/biomewright](https://github.com/peroroti1973/biomewright) | — | ⭐614 | <p align="center"<img src="docs/banner.png" alt="Biomewright banner" width="100% |
-| 9 | [righrasliastif1987/quadsmith](https://github.com/righrasliastif1987/quadsmith) | — | ⭐610 | <p align="center"<img src="docs/banner.png" alt="Quadsmith banner" width="100%"< |
-| 10 | [bigedpauprof1983/commonvault](https://github.com/bigedpauprof1983/commonvault) | — | ⭐597 | <p align="center"<img src="docs/banner.png" alt="Commonvault banner" width="100% |
+| 1 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | Python | ⭐3517 | Curated list of awesome Claude trading resources. |
+| 2 | [sai2fast/zword](https://github.com/sai2fast/zword) | Rust | ⭐1806 | The reverse engineering engine built for AI agents. Decompile whole binaries in  |
+| 3 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | — | ⭐1416 | AI assistant and MCP bridge for Blender: chat with a local or cloud model that b |
+| 4 | [tiann/iDroid](https://github.com/tiann/iDroid) | C++ | ⭐1284 |  |
+| 5 | [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) | Python | ⭐1108 | The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code |
+| 6 | [bunnymarcus/nano-banana-3-api](https://github.com/bunnymarcus/nano-banana-3-api) | Python | ⭐801 | 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, N |
+| 7 | [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) | — | ⭐713 | Free AI for Blender that edits only what you select: draw a region, pick faces o |
+| 8 | [righrasliastif1987/quadsmith](https://github.com/righrasliastif1987/quadsmith) | — | ⭐695 | <p align="center"<img src="docs/banner.png" alt="Quadsmith banner" width="100%"< |
+| 9 | [bigedpauprof1983/commonvault](https://github.com/bigedpauprof1983/commonvault) | — | ⭐678 | <p align="center"<img src="docs/banner.png" alt="Commonvault banner" width="100% |
+| 10 | [DominikScholz/walzer](https://github.com/DominikScholz/walzer) | TypeScript | ⭐639 | The three.js of audio: write songs in a few lines of JavaScript in a live editor |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-09](records/2026-12-09.md) | RitOnchain/awesome-claude-trading | 3517 |
 | [2026-12-08](records/2026-12-08.md) | HKUDS/Game-Anything | 3499 |
 | [2026-12-07](records/2026-12-07.md) | larpcity/larp | 9019 |
 | [2026-12-06](records/2026-12-06.md) | gamingwithhomie/larp | 4638 |
