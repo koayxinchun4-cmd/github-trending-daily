@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-09
+## Latest: 2026-12-11
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) | Python | ⭐3517 | Curated list of awesome Claude trading resources. |
-| 2 | [sai2fast/zword](https://github.com/sai2fast/zword) | Rust | ⭐1806 | The reverse engineering engine built for AI agents. Decompile whole binaries in  |
-| 3 | [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) | — | ⭐1416 | AI assistant and MCP bridge for Blender: chat with a local or cloud model that b |
-| 4 | [tiann/iDroid](https://github.com/tiann/iDroid) | C++ | ⭐1284 |  |
-| 5 | [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) | Python | ⭐1108 | The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code |
-| 6 | [bunnymarcus/nano-banana-3-api](https://github.com/bunnymarcus/nano-banana-3-api) | Python | ⭐801 | 🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, N |
-| 7 | [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) | — | ⭐713 | Free AI for Blender that edits only what you select: draw a region, pick faces o |
-| 8 | [righrasliastif1987/quadsmith](https://github.com/righrasliastif1987/quadsmith) | — | ⭐695 | <p align="center"<img src="docs/banner.png" alt="Quadsmith banner" width="100%"< |
-| 9 | [bigedpauprof1983/commonvault](https://github.com/bigedpauprof1983/commonvault) | — | ⭐678 | <p align="center"<img src="docs/banner.png" alt="Commonvault banner" width="100% |
-| 10 | [DominikScholz/walzer](https://github.com/DominikScholz/walzer) | TypeScript | ⭐639 | The three.js of audio: write songs in a few lines of JavaScript in a live editor |
+| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | C++ | ⭐4924 | Open an app. You're in iOS. |
+| 2 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | Python | ⭐3040 | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python fu |
+| 3 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | TypeScript | ⭐1701 | Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, |
+| 4 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | ⭐1244 | Your own uncensored AI on your computer or phone. One command checks your device |
+| 5 | [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) | Jupyter Notebook | ⭐1109 | Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fN |
+| 6 | [anomalyco/tear](https://github.com/anomalyco/tear) | TypeScript | ⭐764 | Deterministic simulation and model-based testing. Verify your code. |
+| 7 | [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | Python | ⭐529 | Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native R |
+| 8 | [reutalmodil1979/clayvane-sculpt](https://github.com/reutalmodil1979/clayvane-sculpt) | — | ⭐494 | Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layer |
+| 9 | [eltirera1986/tumblewick-sim](https://github.com/eltirera1986/tumblewick-sim) | — | ⭐493 | Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and |
+| 10 | [rehihyne1982/cowlick-hair](https://github.com/rehihyne1982/cowlick-hair) | — | ⭐489 | Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, co |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-11](records/2026-12-11.md) | tiann/iDroid | 4924 |
 | [2026-12-09](records/2026-12-09.md) | RitOnchain/awesome-claude-trading | 3517 |
 | [2026-12-08](records/2026-12-08.md) | HKUDS/Game-Anything | 3499 |
 | [2026-12-07](records/2026-12-07.md) | larpcity/larp | 9019 |
