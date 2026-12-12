@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-11
+## Latest: 2026-12-12
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [tiann/iDroid](https://github.com/tiann/iDroid) | C++ | ⭐4924 | Open an app. You're in iOS. |
-| 2 | [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) | Python | ⭐3040 | The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python fu |
-| 3 | [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) | TypeScript | ⭐1701 | Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, |
-| 4 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | ⭐1244 | Your own uncensored AI on your computer or phone. One command checks your device |
-| 5 | [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) | Jupyter Notebook | ⭐1109 | Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fN |
-| 6 | [anomalyco/tear](https://github.com/anomalyco/tear) | TypeScript | ⭐764 | Deterministic simulation and model-based testing. Verify your code. |
-| 7 | [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | Python | ⭐529 | Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native R |
-| 8 | [reutalmodil1979/clayvane-sculpt](https://github.com/reutalmodil1979/clayvane-sculpt) | — | ⭐494 | Sculpt toolkit for Blender: a 36-preset brush library, Mask Studio, sculpt layer |
-| 9 | [eltirera1986/tumblewick-sim](https://github.com/eltirera1986/tumblewick-sim) | — | ⭐493 | Simulation toolkit for Blender: one-click cloth and rigid body presets, wall and |
-| 10 | [rehihyne1982/cowlick-hair](https://github.com/rehihyne1982/cowlick-hair) | — | ⭐489 | Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, co |
+| 1 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | ⭐5001 | Your own uncensored AI on your computer or phone. One command checks your device |
+| 2 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Python | ⭐1971 | Curated factory of every free AI API : 89 verified providers, 458 free models &  |
+| 3 | [anomalyco/tear](https://github.com/anomalyco/tear) | TypeScript | ⭐1516 | Deterministic simulation and model-based testing. Verify your code. |
+| 4 | [ampdonortrolley/antimicrox-Enhanced](https://github.com/ampdonortrolley/antimicrox-Enhanced) | — | ⭐477 | Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles,  |
+| 5 | [Archmorattle/ExplorerPatcher-Enhanced](https://github.com/Archmorattle/ExplorerPatcher-Enhanced) | — | ⭐476 | Unofficial enhanced fork of ExplorerPatcher 26100.6 (GPL-2.0). Settings GUI over |
+| 6 | [ActivistHide/BorderlessGaming-Enhanced](https://github.com/ActivistHide/BorderlessGaming-Enhanced) | — | ⭐475 | Unofficial enhanced fork of Borderless Gaming 9.5.9 (GPL-2.0). Rule engine, prof |
+| 7 | [AmberVendorRuminate/btcrecover-Enhanced](https://github.com/AmberVendorRuminate/btcrecover-Enhanced) | — | ⭐474 | Unofficial enhanced fork of btcrecover 0.17.13 (GPL-2.0). Wizard instead of CLI, |
+| 8 | [Archivelyafill/ludusavi-Enhanced](https://github.com/Archivelyafill/ludusavi-Enhanced) | — | ⭐472 | Unofficial enhanced fork of ludusavi 0.25.0 (MIT). Automatic encrypted save back |
+| 9 | [AdmiralForum50/QuickLook-Enhanced](https://github.com/AdmiralForum50/QuickLook-Enhanced) | — | ⭐471 | Unofficial enhanced fork of QuickLook 4.1.0 (GPL-3.0). Space-bar previews for 18 |
+| 10 | [agentassistantrouter/r2modman-Enhanced](https://github.com/agentassistantrouter/r2modman-Enhanced) | — | ⭐470 | Unofficial enhanced fork of r2modmanPlus 3.1.44 (MIT). Snapshots with diff resto |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-12](records/2026-12-12.md) | 51bodila/all-uncensored-ai | 5001 |
 | [2026-12-11](records/2026-12-11.md) | tiann/iDroid | 4924 |
 | [2026-12-09](records/2026-12-09.md) | RitOnchain/awesome-claude-trading | 3517 |
 | [2026-12-08](records/2026-12-08.md) | HKUDS/Game-Anything | 3499 |
