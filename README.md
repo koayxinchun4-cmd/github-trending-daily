@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-12
+## Latest: 2026-12-13
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai) | Python | ⭐5768 | Your own uncensored AI on your computer or phone. One command checks your device |
-| 2 | [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) | Python | ⭐2545 | Curated factory of every free AI API : 89 verified providers, 458 free models &  |
-| 3 | [anomalyco/tear](https://github.com/anomalyco/tear) | TypeScript | ⭐1661 | Deterministic simulation and model-based testing. Verify your code. |
-| 4 | [MeshInfiltratorGuide/Lossless-Scaling-2026](https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026) | HTML | ⭐1354 | Lossless Scaling is a versatile application for resizing images and videos witho |
-| 5 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | ⭐1244 | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster th |
-| 6 | [anomalyco/blood](https://github.com/anomalyco/blood) | — | ⭐1074 | A safe systems programming language with zero unsafe, typed effects, value seman |
-| 7 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | Python | ⭐853 | Two paths in one repo: learn quant trading from zero, or trade now with a team o |
-| 8 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | ⭐565 | Explore 630 animation styles and 15 longer films. Find a look, study a shot and  |
-| 9 | [ampdonortrolley/antimicrox-Enhanced](https://github.com/ampdonortrolley/antimicrox-Enhanced) | — | ⭐477 | Unofficial enhanced fork of AntiMicroX 3.4.1 (GPL-3.0). Per-game auto profiles,  |
-| 10 | [Archmorattle/ExplorerPatcher-Enhanced](https://github.com/Archmorattle/ExplorerPatcher-Enhanced) | — | ⭐476 | Unofficial enhanced fork of ExplorerPatcher 26100.6 (GPL-2.0). Settings GUI over |
+| 1 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | ⭐1963 | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster th |
+| 2 | [anomalyco/blood](https://github.com/anomalyco/blood) | — | ⭐1539 | A safe systems programming language with zero unsafe, typed effects, value seman |
+| 3 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | ⭐1251 | Explore 630 animation styles and 15 longer films. Find a look, study a shot and  |
+| 4 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | Python | ⭐988 | Two paths in one repo: learn quant trading from zero, or trade now with a team o |
+| 5 | [ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta) | Kotlin | ⭐794 | LSPosed (API 102) Device Region & Environment Guard Module for Android |
+| 6 | [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) | Python | ⭐679 | GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / C |
+| 7 | [huami1314/Facet](https://github.com/huami1314/Facet) | Swift | ⭐675 | iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 R |
+| 8 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | Objective-C | ⭐520 |  |
+| 9 | [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab) | JavaScript | ⭐501 | Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-tim |
+| 10 | [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) | Python | ⭐434 | GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-vi |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-13](records/2026-12-13.md) | ACE-Music/ACE-Music-V1-Flash | 1963 |
 | [2026-12-12](records/2026-12-12.md) | 51bodila/all-uncensored-ai | 5768 |
 | [2026-12-12](records/2026-12-12.md) | 51bodila/all-uncensored-ai | 5001 |
 | [2026-12-11](records/2026-12-11.md) | tiann/iDroid | 4924 |
