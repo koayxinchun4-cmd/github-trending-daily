@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-13
+## Latest: 2026-12-15
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | Python | ⭐1963 | ACE Music V1 Flash: text to whole songs on your own computer, streamed faster th |
-| 2 | [anomalyco/blood](https://github.com/anomalyco/blood) | — | ⭐1539 | A safe systems programming language with zero unsafe, typed effects, value seman |
-| 3 | [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) | C++ | ⭐1251 | Explore 630 animation styles and 15 longer films. Find a look, study a shot and  |
-| 4 | [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) | Python | ⭐988 | Two paths in one repo: learn quant trading from zero, or trade now with a team o |
-| 5 | [ShintoKosei/Opusetta](https://github.com/ShintoKosei/Opusetta) | Kotlin | ⭐794 | LSPosed (API 102) Device Region & Environment Guard Module for Android |
-| 6 | [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) | Python | ⭐679 | GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / C |
-| 7 | [huami1314/Facet](https://github.com/huami1314/Facet) | Swift | ⭐675 | iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 R |
-| 8 | [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) | Objective-C | ⭐520 |  |
-| 9 | [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab) | JavaScript | ⭐501 | Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-tim |
-| 10 | [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) | Python | ⭐434 | GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-vi |
+| 1 | [philschmidd/veyra-wallet](https://github.com/philschmidd/veyra-wallet) | TypeScript | ⭐1505 | Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signa |
+| 2 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Python | ⭐681 | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites:  |
+| 3 | [bharinosha/portfolio-analysis](https://github.com/bharinosha/portfolio-analysis) | Python | ⭐482 | Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, ma |
+| 4 | [Lunarion31/Sweep](https://github.com/Lunarion31/Sweep) | Swift | ⭐382 | A free Mac cleaner and storage monitor |
+| 5 | [joranemla/hotd0g-files](https://github.com/joranemla/hotd0g-files) | Objective-C | ⭐302 | A hotd0g file browser for iOS 15-27. |
+| 6 | [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa) | Python | ⭐275 |  |
+| 7 | [FONSmartChain/fsc-signet](https://github.com/FONSmartChain/fsc-signet) | Elixir | ⭐270 | Lightweight Ethereum Key Manager & RPC Client in Elixir |
+| 8 | [thita-ai/take-home-assignments](https://github.com/thita-ai/take-home-assignments) | Python | ⭐265 | Real take-home assessments from Anthropic, OpenAI, Stripe, Databricks, Airbnb an |
+| 9 | [sahenjp/RustXNG](https://github.com/sahenjp/RustXNG) | Rust | ⭐257 | Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. |
+| 10 | [crispens/fanqiecli](https://github.com/crispens/fanqiecli) | Shell | ⭐251 | 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill / Fanqie Novel Downloader |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-15](records/2026-12-15.md) | philschmidd/veyra-wallet | 1505 |
 | [2026-12-13](records/2026-12-13.md) | ACE-Music/ACE-Music-V1-Flash | 1963 |
 | [2026-12-12](records/2026-12-12.md) | 51bodila/all-uncensored-ai | 5768 |
 | [2026-12-12](records/2026-12-12.md) | 51bodila/all-uncensored-ai | 5001 |
