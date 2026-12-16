@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-15
+## Latest: 2026-12-16
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [philschmidd/veyra-wallet](https://github.com/philschmidd/veyra-wallet) | TypeScript | ⭐1505 | Veyra — A cryptocurrency wallet prototype featuring post-quantum ML-DSA-65 signa |
-| 2 | [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) | Python | ⭐681 | Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites:  |
-| 3 | [bharinosha/portfolio-analysis](https://github.com/bharinosha/portfolio-analysis) | Python | ⭐482 | Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, ma |
-| 4 | [Lunarion31/Sweep](https://github.com/Lunarion31/Sweep) | Swift | ⭐382 | A free Mac cleaner and storage monitor |
-| 5 | [joranemla/hotd0g-files](https://github.com/joranemla/hotd0g-files) | Objective-C | ⭐302 | A hotd0g file browser for iOS 15-27. |
-| 6 | [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa) | Python | ⭐275 |  |
-| 7 | [FONSmartChain/fsc-signet](https://github.com/FONSmartChain/fsc-signet) | Elixir | ⭐270 | Lightweight Ethereum Key Manager & RPC Client in Elixir |
-| 8 | [thita-ai/take-home-assignments](https://github.com/thita-ai/take-home-assignments) | Python | ⭐265 | Real take-home assessments from Anthropic, OpenAI, Stripe, Databricks, Airbnb an |
-| 9 | [sahenjp/RustXNG](https://github.com/sahenjp/RustXNG) | Rust | ⭐257 | Self-hosted metasearch and grounding engine for AI agents, based on SearXNG. |
-| 10 | [crispens/fanqiecli](https://github.com/crispens/fanqiecli) | Shell | ⭐251 | 🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill / Fanqie Novel Downloader |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | ⭐8437 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scree |
+| 2 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | ⭐1022 | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. |
+| 3 | [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor) | Python | ⭐528 | Your MacBook can feel what you type: reads keystrokes from the built-in motion s |
+| 4 | [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa) | Python | ⭐491 |  |
+| 5 | [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) | — | ⭐490 |  |
+| 6 | [RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable) | Python | ⭐422 | Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step |
+| 7 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive) | Go | ⭐367 | Open-source alternative to OpenAI Skydive: local-first, cross-platform computer- |
+| 8 | [joranemla/hotd0g-files](https://github.com/joranemla/hotd0g-files) | Objective-C | ⭐313 | A hotd0g file browser for iOS 15-27. |
+| 9 | [budongdaimadejilao/BandPilot](https://github.com/budongdaimadejilao/BandPilot) | Kotlin | ⭐290 | BandPilot（频段领航）1.2.4：完整保留原始求助海报与赞赏码（无损 PNG），开屏 5 秒倒计时；按运营商选最优频段，root/Shizuku 下频段 |
+| 10 | [geohot0199/JEPA](https://github.com/geohot0199/JEPA) | Python | ⭐285 | Here is it what you need.  |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-16](records/2026-12-16.md) | walidboulanouar/freefall | 8437 |
 | [2026-12-15](records/2026-12-15.md) | philschmidd/veyra-wallet | 1505 |
 | [2026-12-13](records/2026-12-13.md) | ACE-Music/ACE-Music-V1-Flash | 1963 |
 | [2026-12-12](records/2026-12-12.md) | 51bodila/all-uncensored-ai | 5768 |
