@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-16
+## Latest: 2026-12-17
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | ⭐16836 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scree |
-| 2 | [saadkamal/opensky](https://github.com/saadkamal/opensky) | JavaScript | ⭐2324 | The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. |
-| 3 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | ⭐838 | Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. |
-| 4 | [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa) | Python | ⭐650 |  |
-| 5 | [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor) | Python | ⭐600 | Your MacBook can feel what you type: reads keystrokes from the built-in motion s |
-| 6 | [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) | — | ⭐580 |  |
-| 7 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive) | Go | ⭐501 | Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use |
-| 8 | [geohot0199/JEPA](https://github.com/geohot0199/JEPA) | Python | ⭐452 | Here is it what you need.  |
-| 9 | [RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable) | Python | ⭐437 | Run a free, local coding AI distilled from Fable 5's coding traces: step-by-step |
-| 10 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | JavaScript | ⭐338 | Open-source 3D character editor for body and face sculpting, strand-based hair g |
+| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | ⭐23808 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scree |
+| 2 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | ⭐1934 | Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS |
+| 3 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | JavaScript | ⭐1355 | Open-source 3D character editor for body and face sculpting, strand-based hair g |
+| 4 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | ⭐1275 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
+| 5 | [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) | — | ⭐647 |  |
+| 6 | [naklecha/caramel-2](https://github.com/naklecha/caramel-2) | Python | ⭐595 | Caramel-2, a voice model that runs on your MacBook |
+| 7 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive) | Go | ⭐532 | Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use |
+| 8 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Python | ⭐489 | Film a place on your phone, get it back in Blender at real size. An agent skill  |
+| 9 | [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) | Python | ⭐478 | PaperDraw is a harness for drawing the figures and tables of research papers, op |
+| 10 | [geohot0199/JEPA](https://github.com/geohot0199/JEPA) | Python | ⭐467 | Here is it what you need.  |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-17](records/2026-12-17.md) | walidboulanouar/freefall | 23808 |
 | [2026-12-16](records/2026-12-16.md) | walidboulanouar/freefall | 16836 |
 | [2026-12-16](records/2026-12-16.md) | walidboulanouar/freefall | 8437 |
 | [2026-12-15](records/2026-12-15.md) | philschmidd/veyra-wallet | 1505 |
