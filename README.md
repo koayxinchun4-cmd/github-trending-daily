@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-17
+## Latest: 2026-12-18
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | Python | ⭐23808 | The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + scree |
-| 2 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | Rust | ⭐1934 | Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS |
-| 3 | [azakhary/humanoit](https://github.com/azakhary/humanoit) | JavaScript | ⭐1355 | Open-source 3D character editor for body and face sculpting, strand-based hair g |
-| 4 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | ⭐1275 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
-| 5 | [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) | — | ⭐647 |  |
-| 6 | [naklecha/caramel-2](https://github.com/naklecha/caramel-2) | Python | ⭐595 | Caramel-2, a voice model that runs on your MacBook |
-| 7 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive) | Go | ⭐532 | Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use |
-| 8 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Python | ⭐489 | Film a place on your phone, get it back in Blender at real size. An agent skill  |
-| 9 | [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) | Python | ⭐478 | PaperDraw is a harness for drawing the figures and tables of research papers, op |
-| 10 | [geohot0199/JEPA](https://github.com/geohot0199/JEPA) | Python | ⭐467 | Here is it what you need.  |
+| 1 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | ⭐1957 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
+| 2 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | ⭐1073 | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a soft |
+| 3 | [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) | Python | ⭐830 | PaperDraw is a harness for drawing the figures and tables of research papers, op |
+| 4 | [yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas) | Swift | ⭐830 | 【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語） |
+| 5 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Python | ⭐789 | Film a place on your phone, get it back in Blender at real size. An agent skill  |
+| 6 | [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) | PowerShell | ⭐767 | unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full  |
+| 7 | [naklecha/caramel-2](https://github.com/naklecha/caramel-2) | Python | ⭐725 | Caramel-2, a voice model that runs on your MacBook |
+| 8 | [jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive) | JavaScript | ⭐644 | A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time |
+| 9 | [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) | Java | ⭐564 | Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JW |
+| 10 | [web-casa/divemakeup](https://github.com/web-casa/divemakeup) | Go | ⭐530 | Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Lin |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-18](records/2026-12-18.md) | SirilLM/siri-llm | 1957 |
 | [2026-12-17](records/2026-12-17.md) | walidboulanouar/freefall | 23808 |
 | [2026-12-16](records/2026-12-16.md) | walidboulanouar/freefall | 16836 |
 | [2026-12-16](records/2026-12-16.md) | walidboulanouar/freefall | 8437 |
