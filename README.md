@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-18
+## Latest: 2026-12-19
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) | JavaScript | ⭐1957 | Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 |
-| 2 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | ⭐1073 | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a soft |
-| 3 | [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) | Python | ⭐830 | PaperDraw is a harness for drawing the figures and tables of research papers, op |
-| 4 | [yushu-ing/MacOverseas](https://github.com/yushu-ing/MacOverseas) | Swift | ⭐830 | 【Mac外区伴侣 / MacOverseas】原生 macOS 跨区 Apple 生态体检与解锁启动台（Liquid Glass · 简体中文 / 日本語） |
-| 5 | [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) | Python | ⭐789 | Film a place on your phone, get it back in Blender at real size. An agent skill  |
-| 6 | [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) | PowerShell | ⭐767 | unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full  |
-| 7 | [naklecha/caramel-2](https://github.com/naklecha/caramel-2) | Python | ⭐725 | Caramel-2, a voice model that runs on your MacBook |
-| 8 | [jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive) | JavaScript | ⭐644 | A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time |
-| 9 | [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) | Java | ⭐564 | Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JW |
-| 10 | [web-casa/divemakeup](https://github.com/web-casa/divemakeup) | Go | ⭐530 | Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Lin |
+| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | ⭐16704 |  |
+| 2 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | ⭐3959 | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a soft |
+| 3 | [stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator) | — | ⭐1428 | Best AI For Generating Images And Videos For Free. Realistic results, fast gener |
+| 4 | [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) | PowerShell | ⭐1199 | unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full  |
+| 5 | [web-casa/divemakeup](https://github.com/web-casa/divemakeup) | Go | ⭐940 | Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Lin |
+| 6 | [jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive) | Python | ⭐648 | A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time |
+| 7 | [arkanapatrick/AI-Waifu-Generator](https://github.com/arkanapatrick/AI-Waifu-Generator) | Python | ⭐503 | AI waifu generator: create an anime girlfriend (or husbando) who chats, remember |
+| 8 | [erlansandi76/AI-Futa-Manhwa-Generator](https://github.com/erlansandi76/AI-Futa-Manhwa-Generator) | Python | ⭐500 | Uncensored AI futa & manhwa character generator: trans and futa-style adult char |
+| 9 | [anbianpatrick/AI-Manga-Girl-Generator](https://github.com/anbianpatrick/AI-Manga-Girl-Generator) | Python | ⭐495 | AI manga girl generator: design your own manga or anime heroine and get new pict |
+| 10 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | ⭐462 | A 3D modeling, lighting and path-tracing engine for AI agents, in one 1.03 MB fi |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-19](records/2026-12-19.md) | anthropics/rattle | 16704 |
 | [2026-12-18](records/2026-12-18.md) | SirilLM/siri-llm | 1957 |
 | [2026-12-17](records/2026-12-17.md) | walidboulanouar/freefall | 23808 |
 | [2026-12-16](records/2026-12-16.md) | walidboulanouar/freefall | 16836 |
