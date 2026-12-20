@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-19
+## Latest: 2026-12-20
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [anthropics/rattle](https://github.com/anthropics/rattle) | Rust | ⭐16704 |  |
-| 2 | [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) | C | ⭐3959 | LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a soft |
-| 3 | [stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator) | — | ⭐1428 | Best AI For Generating Images And Videos For Free. Realistic results, fast gener |
-| 4 | [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) | PowerShell | ⭐1199 | unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full  |
-| 5 | [web-casa/divemakeup](https://github.com/web-casa/divemakeup) | Go | ⭐940 | Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Lin |
-| 6 | [jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive) | Python | ⭐648 | A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time |
-| 7 | [arkanapatrick/AI-Waifu-Generator](https://github.com/arkanapatrick/AI-Waifu-Generator) | Python | ⭐503 | AI waifu generator: create an anime girlfriend (or husbando) who chats, remember |
-| 8 | [erlansandi76/AI-Futa-Manhwa-Generator](https://github.com/erlansandi76/AI-Futa-Manhwa-Generator) | Python | ⭐500 | Uncensored AI futa & manhwa character generator: trans and futa-style adult char |
-| 9 | [anbianpatrick/AI-Manga-Girl-Generator](https://github.com/anbianpatrick/AI-Manga-Girl-Generator) | Python | ⭐495 | AI manga girl generator: design your own manga or anime heroine and get new pict |
-| 10 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | ⭐462 | A 3D modeling, lighting and path-tracing engine for AI agents, in one 1.03 MB fi |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | — | ⭐8472 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone exc |
+| 2 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | ⭐2051 | 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no depen |
+| 3 | [stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator) | — | ⭐1444 | Best AI For Generating Images And Videos For Free. Realistic results, fast gener |
+| 4 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | ⭐1229 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigni |
+| 5 | [TestingSpecialist999/Global-AI-API-Gateway-Rankings](https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings) | — | ⭐773 | 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中 |
+| 6 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | ⭐754 | Open-source TradingView alternative in one native binary, written in Anthropic's |
+| 7 | [UrbanChameleon/Lossless-Scaling-2026](https://github.com/UrbanChameleon/Lossless-Scaling-2026) | HTML | ⭐545 | Lossless Scaling is a versatile application for resizing images and videos witho |
+| 8 | [soci-art/3uFPSync-iOS](https://github.com/soci-art/3uFPSync-iOS) | Swift | ⭐491 | 移植上游3uFPSync项目，可以在iOS上永久性安装LocalDevVPN，内置回环，安装的时候需要WIFI，连接内置回环 Ported from the u |
+| 9 | [LossIess-Scaling-Download-Port/.github](https://github.com/LossIess-Scaling-Download-Port/.github) | — | ⭐377 | Lossless Scaling is a powerful Windows gaming utility that enhances visual quali |
+| 10 | [andrianapoplavskaya923-arch/ai-video-training](https://github.com/andrianapoplavskaya923-arch/ai-video-training) | — | ⭐373 | Best And Realistic AI Image And Video Generators of 2026. No Signup, free lists. |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-20](records/2026-12-20.md) | the-shop/mitnc | 8472 |
 | [2026-12-19](records/2026-12-19.md) | anthropics/rattle | 16704 |
 | [2026-12-18](records/2026-12-18.md) | SirilLM/siri-llm | 1957 |
 | [2026-12-17](records/2026-12-17.md) | walidboulanouar/freefall | 23808 |
