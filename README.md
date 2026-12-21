@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-20
+## Latest: 2026-12-21
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | — | ⭐8472 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone exc |
-| 2 | [Bndrwe/bob](https://github.com/Bndrwe/bob) | Python | ⭐2051 | 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no depen |
-| 3 | [stefaniaeth2/uncensored-ai-photo-video-generator](https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator) | — | ⭐1444 | Best AI For Generating Images And Videos For Free. Realistic results, fast gener |
-| 4 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | ⭐1229 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigni |
-| 5 | [TestingSpecialist999/Global-AI-API-Gateway-Rankings](https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings) | — | ⭐773 | 关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中 |
-| 6 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | ⭐754 | Open-source TradingView alternative in one native binary, written in Anthropic's |
-| 7 | [UrbanChameleon/Lossless-Scaling-2026](https://github.com/UrbanChameleon/Lossless-Scaling-2026) | HTML | ⭐545 | Lossless Scaling is a versatile application for resizing images and videos witho |
-| 8 | [soci-art/3uFPSync-iOS](https://github.com/soci-art/3uFPSync-iOS) | Swift | ⭐491 | 移植上游3uFPSync项目，可以在iOS上永久性安装LocalDevVPN，内置回环，安装的时候需要WIFI，连接内置回环 Ported from the u |
-| 9 | [LossIess-Scaling-Download-Port/.github](https://github.com/LossIess-Scaling-Download-Port/.github) | — | ⭐377 | Lossless Scaling is a powerful Windows gaming utility that enhances visual quali |
-| 10 | [andrianapoplavskaya923-arch/ai-video-training](https://github.com/andrianapoplavskaya923-arch/ai-video-training) | — | ⭐373 | Best And Realistic AI Image And Video Generators of 2026. No Signup, free lists. |
+| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | — | ⭐18881 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone exc |
+| 2 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | ⭐1920 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigni |
+| 3 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | ⭐1591 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, |
+| 4 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | ⭐1216 | Open-source TradingView alternative in one native binary, written in Anthropic's |
+| 5 | [soci-art/3uFPSync-iOS](https://github.com/soci-art/3uFPSync-iOS) | Swift | ⭐838 | 移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 |
+| 6 | [LEXUGE/robotic](https://github.com/LEXUGE/robotic) | — | ⭐812 | Block known Anthropic source networks |
+| 7 | [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) | C | ⭐427 | A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a |
+| 8 | [cicinauramaya/NemesIIS-Mitigation](https://github.com/cicinauramaya/NemesIIS-Mitigation) | — | ⭐382 | Automated mitigation, hardening, and remediation tool to protect Microsoft IIS a |
+| 9 | [falconer1340/vector-search-rag-kit](https://github.com/falconer1340/vector-search-rag-kit) | JavaScript | ⭐375 | Hybrid Vector Search, Reranking, pgvector & Qdrant Kit — curated Agent Skills fo |
+| 10 | [teresamelendez/kling-ai-video-luma-dream-machine-kit](https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit) | JavaScript | ⭐375 | Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-21](records/2026-12-21.md) | the-shop/mitnc | 18881 |
 | [2026-12-20](records/2026-12-20.md) | the-shop/mitnc | 8472 |
 | [2026-12-19](records/2026-12-19.md) | anthropics/rattle | 16704 |
 | [2026-12-18](records/2026-12-18.md) | SirilLM/siri-llm | 1957 |
