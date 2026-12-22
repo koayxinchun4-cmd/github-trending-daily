@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-21
+## Latest: 2026-12-22
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [the-shop/mitnc](https://github.com/the-shop/mitnc) | — | ⭐18881 | MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone exc |
-| 2 | [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) | Python | ⭐1920 | Standalone script to install 3uTools' FairPlay creds to device, allow permasigni |
-| 3 | [Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index) | TypeScript | ⭐1591 | Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, |
-| 4 | [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | HTML | ⭐1216 | Open-source TradingView alternative in one native binary, written in Anthropic's |
-| 5 | [soci-art/3uFPSync-iOS](https://github.com/soci-art/3uFPSync-iOS) | Swift | ⭐838 | 移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 |
-| 6 | [LEXUGE/robotic](https://github.com/LEXUGE/robotic) | — | ⭐812 | Block known Anthropic source networks |
-| 7 | [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) | C | ⭐427 | A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a |
-| 8 | [cicinauramaya/NemesIIS-Mitigation](https://github.com/cicinauramaya/NemesIIS-Mitigation) | — | ⭐382 | Automated mitigation, hardening, and remediation tool to protect Microsoft IIS a |
-| 9 | [falconer1340/vector-search-rag-kit](https://github.com/falconer1340/vector-search-rag-kit) | JavaScript | ⭐375 | Hybrid Vector Search, Reranking, pgvector & Qdrant Kit — curated Agent Skills fo |
-| 10 | [teresamelendez/kling-ai-video-luma-dream-machine-kit](https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit) | JavaScript | ⭐375 | Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit |
+| 1 | [21ar/open-ui](https://github.com/21ar/open-ui) | Swift | ⭐1771 |  |
+| 2 | [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) | C | ⭐904 | A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a |
+| 3 | [LEXUGE/robotic](https://github.com/LEXUGE/robotic) | — | ⭐852 | Block known Anthropic source networks |
+| 4 | [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Rust | ⭐732 | Talk to your Android phone: a single-binary Rust CLI that streams your phone scr |
+| 5 | [cicinauramaya/NemesIIS-Mitigation](https://github.com/cicinauramaya/NemesIIS-Mitigation) | — | ⭐473 | Automated mitigation, hardening, and remediation tool to protect Microsoft IIS a |
+| 6 | [math-fournity/jailbreaks](https://github.com/math-fournity/jailbreaks) | — | ⭐357 | 破甲资源收藏 |
+| 7 | [codejunkie99/zerochrome](https://github.com/codejunkie99/zerochrome) | Python | ⭐352 | Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.6 |
+| 8 | [taehnkim/webxtract](https://github.com/taehnkim/webxtract) | JavaScript | ⭐336 |  |
+| 9 | [madriztra/Madify](https://github.com/madriztra/Madify) | — | ⭐335 | Lightweight web browser for Windows 10 and 11, written in Rust. Under 1 MB, with |
+| 10 | [ktiays/UiUi](https://github.com/ktiays/UiUi) | C++ | ⭐324 | UIKit-style cross-platform C++20 UI framework with views, controls, navigation,  |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-22](records/2026-12-22.md) | 21ar/open-ui | 1771 |
 | [2026-12-21](records/2026-12-21.md) | the-shop/mitnc | 18881 |
 | [2026-12-20](records/2026-12-20.md) | the-shop/mitnc | 8472 |
 | [2026-12-19](records/2026-12-19.md) | anthropics/rattle | 16704 |
