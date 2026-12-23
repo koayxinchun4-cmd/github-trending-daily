@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-22
+## Latest: 2026-12-23
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [21ar/open-ui](https://github.com/21ar/open-ui) | Swift | ⭐1771 |  |
-| 2 | [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) | C | ⭐904 | A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a |
-| 3 | [LEXUGE/robotic](https://github.com/LEXUGE/robotic) | — | ⭐852 | Block known Anthropic source networks |
-| 4 | [qybaihe/skyphone](https://github.com/qybaihe/skyphone) | Rust | ⭐732 | Talk to your Android phone: a single-binary Rust CLI that streams your phone scr |
-| 5 | [cicinauramaya/NemesIIS-Mitigation](https://github.com/cicinauramaya/NemesIIS-Mitigation) | — | ⭐473 | Automated mitigation, hardening, and remediation tool to protect Microsoft IIS a |
-| 6 | [math-fournity/jailbreaks](https://github.com/math-fournity/jailbreaks) | — | ⭐357 | 破甲资源收藏 |
-| 7 | [codejunkie99/zerochrome](https://github.com/codejunkie99/zerochrome) | Python | ⭐352 | Experimental zero-browser programmatic video engine in Rattle: 337 KB ELF, 150.6 |
-| 8 | [taehnkim/webxtract](https://github.com/taehnkim/webxtract) | JavaScript | ⭐336 |  |
-| 9 | [madriztra/Madify](https://github.com/madriztra/Madify) | — | ⭐335 | Lightweight web browser for Windows 10 and 11, written in Rust. Under 1 MB, with |
-| 10 | [ktiays/UiUi](https://github.com/ktiays/UiUi) | C++ | ⭐324 | UIKit-style cross-platform C++20 UI framework with views, controls, navigation,  |
+| 1 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | ⭐3331 | A curated collection of real-world UI interactions, motion patterns, and design  |
+| 2 | [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) | C | ⭐1030 | A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a |
+| 3 | [RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow](https://github.com/RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow) | — | ⭐514 | Unofficial Windows fork. A Windows save editor for Cyberpunk 2077 with branching |
+| 4 | [forwardartisantell/Polling-Pulse](https://github.com/forwardartisantell/Polling-Pulse) | — | ⭐513 | Unofficial fork concept. A Windows gamepad timing lab with matched runs, percent |
+| 5 | [RamCarrierHelix/Lumafly-Lantern](https://github.com/RamCarrierHelix/Lumafly-Lantern) | — | ⭐513 | Unofficial Windows fork. A Windows modpack companion for Hollow Knight with prac |
+| 6 | [Radianceunderspade/Converseen-Prism](https://github.com/Radianceunderspade/Converseen-Prism) | — | ⭐513 | Unofficial Windows fork. A Windows batch image workflow with multi-size export r |
+| 7 | [Rayuifortress/Stardrop-Enhanced](https://github.com/Rayuifortress/Stardrop-Enhanced) | — | ⭐513 | Unofficial Windows fork. A Windows profile planner for Stardew Valley with farm- |
+| 8 | [RealmObelisk/AQUA-Studio](https://github.com/RealmObelisk/AQUA-Studio) | — | ⭐513 | Unofficial Windows fork. A Windows parametric EQ workspace for Equalizer APO wit |
+| 9 | [RapidLordVestibule/SatisfactoryModManager-Foundry](https://github.com/RapidLordVestibule/SatisfactoryModManager-Foundry) | — | ⭐513 | Unofficial Windows fork. A Windows mod planner for Satisfactory with dependency  |
+| 10 | [GiverDiscriminate/BG3ModManager-Chronicle](https://github.com/GiverDiscriminate/BG3ModManager-Chronicle) | — | ⭐513 | Unofficial fork concept. A Windows load-order planner for Baldur’s Gate 3 with c |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-23](records/2026-12-23.md) | 21ar/open-ui | 3331 |
 | [2026-12-22](records/2026-12-22.md) | 21ar/open-ui | 1771 |
 | [2026-12-21](records/2026-12-21.md) | the-shop/mitnc | 18881 |
 | [2026-12-20](records/2026-12-20.md) | the-shop/mitnc | 8472 |
