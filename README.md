@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-23
+## Latest: 2026-12-24
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [21ar/open-ui](https://github.com/21ar/open-ui) | Python | ⭐3331 | A curated collection of real-world UI interactions, motion patterns, and design  |
-| 2 | [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) | C | ⭐1030 | A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a |
-| 3 | [RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow](https://github.com/RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow) | — | ⭐514 | Unofficial Windows fork. A Windows save editor for Cyberpunk 2077 with branching |
-| 4 | [forwardartisantell/Polling-Pulse](https://github.com/forwardartisantell/Polling-Pulse) | — | ⭐513 | Unofficial fork concept. A Windows gamepad timing lab with matched runs, percent |
-| 5 | [RamCarrierHelix/Lumafly-Lantern](https://github.com/RamCarrierHelix/Lumafly-Lantern) | — | ⭐513 | Unofficial Windows fork. A Windows modpack companion for Hollow Knight with prac |
-| 6 | [Radianceunderspade/Converseen-Prism](https://github.com/Radianceunderspade/Converseen-Prism) | — | ⭐513 | Unofficial Windows fork. A Windows batch image workflow with multi-size export r |
-| 7 | [Rayuifortress/Stardrop-Enhanced](https://github.com/Rayuifortress/Stardrop-Enhanced) | — | ⭐513 | Unofficial Windows fork. A Windows profile planner for Stardew Valley with farm- |
-| 8 | [RealmObelisk/AQUA-Studio](https://github.com/RealmObelisk/AQUA-Studio) | — | ⭐513 | Unofficial Windows fork. A Windows parametric EQ workspace for Equalizer APO wit |
-| 9 | [RapidLordVestibule/SatisfactoryModManager-Foundry](https://github.com/RapidLordVestibule/SatisfactoryModManager-Foundry) | — | ⭐513 | Unofficial Windows fork. A Windows mod planner for Satisfactory with dependency  |
-| 10 | [GiverDiscriminate/BG3ModManager-Chronicle](https://github.com/GiverDiscriminate/BG3ModManager-Chronicle) | — | ⭐513 | Unofficial fork concept. A Windows load-order planner for Baldur’s Gate 3 with c |
+| 1 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | — | ⭐1643 | Completely uncensored AI image & video generator for adults (18+) with natural v |
+| 2 | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) | Python | ⭐1170 | AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzz |
+| 3 | [ABurakk/paywall-expert](https://github.com/ABurakk/paywall-expert) | Python | ⭐613 | Claude Code skill for paywall and pricing decisions: ship, hold or roll back, wi |
+| 4 | [erfanzar/inferrax](https://github.com/erfanzar/inferrax) | Rust | ⭐605 | Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon  |
+| 5 | [context-dot-dev/slopsans](https://github.com/context-dot-dev/slopsans) | Python | ⭐553 | An OpenType font that underlines AI clichés as you type. Try it locally in your  |
+| 6 | [Reukix/Reloc2](https://github.com/Reukix/Reloc2) | Go | ⭐552 | Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy |
+| 7 | [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | Python | ⭐551 | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 10 |
+| 8 | [houlong-xiong/Harmonic-Reasoning](https://github.com/houlong-xiong/Harmonic-Reasoning) | Python | ⭐548 | Think and act simultaneously — asynchronous continuous-time rolling denoising fo |
+| 9 | [imetn/homelab-os](https://github.com/imetn/homelab-os) | Go | ⭐445 | OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways |
+| 10 | [owencherry/ASPNET-CVE-2026-142748-Hardening](https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening) | — | ⭐416 | Automated hardening, machineKey rotation, and compromise assessment toolkit for  |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-24](records/2026-12-24.md) | cvhris144/uncensored-ai-photo-video-generators | 1643 |
 | [2026-12-23](records/2026-12-23.md) | 21ar/open-ui | 3331 |
 | [2026-12-22](records/2026-12-22.md) | 21ar/open-ui | 1771 |
 | [2026-12-21](records/2026-12-21.md) | the-shop/mitnc | 18881 |
