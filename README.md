@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-24
+## Latest: 2026-12-25
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | — | ⭐1643 | Completely uncensored AI image & video generator for adults (18+) with natural v |
-| 2 | [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) | Python | ⭐1170 | AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzz |
-| 3 | [ABurakk/paywall-expert](https://github.com/ABurakk/paywall-expert) | Python | ⭐613 | Claude Code skill for paywall and pricing decisions: ship, hold or roll back, wi |
-| 4 | [erfanzar/inferrax](https://github.com/erfanzar/inferrax) | Rust | ⭐605 | Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon  |
-| 5 | [context-dot-dev/slopsans](https://github.com/context-dot-dev/slopsans) | Python | ⭐553 | An OpenType font that underlines AI clichés as you type. Try it locally in your  |
-| 6 | [Reukix/Reloc2](https://github.com/Reukix/Reloc2) | Go | ⭐552 | Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy |
-| 7 | [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | Python | ⭐551 | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 10 |
+| 1 | [yetone/alma](https://github.com/yetone/alma) | Go | ⭐4181 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a |
+| 2 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | — | ⭐2424 | Completely uncensored AI image & video generator for adults (18+) with natural v |
+| 3 | [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) | Python | ⭐1181 | Claude Code skill for paywall and pricing decisions: ship, hold or roll back, wi |
+| 4 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | ⭐944 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| 5 | [imetn/homelab-os](https://github.com/imetn/homelab-os) | Go | ⭐667 | OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways |
+| 6 | [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) | Python | ⭐660 | Efficient KV-Cache & Fast-Weight Prefill for coding and language |
+| 7 | [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | Python | ⭐560 | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 10 |
 | 8 | [houlong-xiong/Harmonic-Reasoning](https://github.com/houlong-xiong/Harmonic-Reasoning) | Python | ⭐548 | Think and act simultaneously — asynchronous continuous-time rolling denoising fo |
-| 9 | [imetn/homelab-os](https://github.com/imetn/homelab-os) | Go | ⭐445 | OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways |
-| 10 | [owencherry/ASPNET-CVE-2026-142748-Hardening](https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening) | — | ⭐416 | Automated hardening, machineKey rotation, and compromise assessment toolkit for  |
+| 9 | [zidhuship/silvex](https://github.com/zidhuship/silvex) | Swift | ⭐544 | A game launcher for Apple Silicon with 1080p presets, 60 Hz frame generation and |
+| 10 | [graphviceroymodify/Lossless-Scaling-Desktop](https://github.com/graphviceroymodify/Lossless-Scaling-Desktop) | — | ⭐497 | Lossless Scaling is a versatile application for resizing images and videos witho |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-25](records/2026-12-25.md) | yetone/alma | 4181 |
 | [2026-12-24](records/2026-12-24.md) | cvhris144/uncensored-ai-photo-video-generators | 1643 |
 | [2026-12-23](records/2026-12-23.md) | 21ar/open-ui | 3331 |
 | [2026-12-22](records/2026-12-22.md) | 21ar/open-ui | 1771 |
