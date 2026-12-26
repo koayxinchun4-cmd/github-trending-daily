@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-25
+## Latest: 2026-12-26
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [yetone/alma](https://github.com/yetone/alma) | Go | ⭐4181 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a |
-| 2 | [cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators) | — | ⭐2424 | Completely uncensored AI image & video generator for adults (18+) with natural v |
-| 3 | [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) | Python | ⭐1181 | Claude Code skill for paywall and pricing decisions: ship, hold or roll back, wi |
-| 4 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | ⭐944 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
-| 5 | [imetn/homelab-os](https://github.com/imetn/homelab-os) | Go | ⭐667 | OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways |
-| 6 | [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) | Python | ⭐660 | Efficient KV-Cache & Fast-Weight Prefill for coding and language |
-| 7 | [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) | Python | ⭐560 | deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 10 |
-| 8 | [houlong-xiong/Harmonic-Reasoning](https://github.com/houlong-xiong/Harmonic-Reasoning) | Python | ⭐548 | Think and act simultaneously — asynchronous continuous-time rolling denoising fo |
-| 9 | [zidhuship/silvex](https://github.com/zidhuship/silvex) | Swift | ⭐544 | A game launcher for Apple Silicon with 1080p presets, 60 Hz frame generation and |
-| 10 | [graphviceroymodify/Lossless-Scaling-Desktop](https://github.com/graphviceroymodify/Lossless-Scaling-Desktop) | — | ⭐497 | Lossless Scaling is a versatile application for resizing images and videos witho |
+| 1 | [yetone/alma](https://github.com/yetone/alma) | Go | ⭐5931 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a |
+| 2 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | ⭐5094 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
+| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | ⭐1907 | A code-first film studio written in Blood |
+| 4 | [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | — | ⭐1407 | Compare AI image and video generators by quality, consistency and cost per resul |
+| 5 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | ⭐1380 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, P |
+| 6 | [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) | Python | ⭐1212 | Claude Code skill for paywall and pricing decisions: ship, hold or roll back, wi |
+| 7 | [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) | Python | ⭐1011 | Efficient KV-Cache & Fast-Weight Prefill for coding and language |
+| 8 | [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | Swift | ⭐675 | Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your ow |
+| 9 | [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | HTML | ⭐626 | Lossless Scaling is a versatile application for resizing images and videos witho |
+| 10 | [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) | Objective-C | ⭐590 |  |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-26](records/2026-12-26.md) | yetone/alma | 5931 |
 | [2026-12-25](records/2026-12-25.md) | yetone/alma | 4181 |
 | [2026-12-24](records/2026-12-24.md) | cvhris144/uncensored-ai-photo-video-generators | 1643 |
 | [2026-12-23](records/2026-12-23.md) | 21ar/open-ui | 3331 |
