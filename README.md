@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-26
+## Latest: 2026-12-27
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [yetone/alma](https://github.com/yetone/alma) | Go | ⭐5931 | AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a |
-| 2 | [fursonek/smooth](https://github.com/fursonek/smooth) | Rust | ⭐5094 | A bar, home panel, Start and window switcher for Windows 11, written in Rust |
-| 3 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | ⭐1907 | A code-first film studio written in Blood |
-| 4 | [arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter) | — | ⭐1407 | Compare AI image and video generators by quality, consistency and cost per resul |
-| 5 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | ⭐1380 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, P |
-| 6 | [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) | Python | ⭐1212 | Claude Code skill for paywall and pricing decisions: ship, hold or roll back, wi |
-| 7 | [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) | Python | ⭐1011 | Efficient KV-Cache & Fast-Weight Prefill for coding and language |
-| 8 | [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | Swift | ⭐675 | Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your ow |
-| 9 | [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | HTML | ⭐626 | Lossless Scaling is a versatile application for resizing images and videos witho |
-| 10 | [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) | Objective-C | ⭐590 |  |
+| 1 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | ⭐3920 | A code-first film studio written in Blood |
+| 2 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | ⭐2858 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, P |
+| 3 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | — | ⭐2293 |  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI v |
+| 4 | [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | HTML | ⭐1635 | Lossless Scaling is a versatile application for resizing images and videos witho |
+| 5 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | ⭐1403 | FTLC is a C and C++ compiler |
+| 6 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | ⭐1085 | A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: n |
+| 7 | [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) | Python | ⭐1063 | Efficient KV-Cache & Fast-Weight Prefill for coding and language |
+| 8 | [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | Swift | ⭐1033 | Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your ow |
+| 9 | [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) | Objective-C | ⭐912 |  |
+| 10 | [ashhart/HKV](https://github.com/ashhart/HKV) | Python | ⭐604 | HorizonKV |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-27](records/2026-12-27.md) | anomalyco/bloodshot | 3920 |
 | [2026-12-26](records/2026-12-26.md) | yetone/alma | 5931 |
 | [2026-12-25](records/2026-12-25.md) | yetone/alma | 4181 |
 | [2026-12-24](records/2026-12-24.md) | cvhris144/uncensored-ai-photo-video-generators | 1643 |
