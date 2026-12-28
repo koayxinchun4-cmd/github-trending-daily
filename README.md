@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-27
+## Latest: 2026-12-28
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) | C | ⭐3920 | A code-first film studio written in Blood |
-| 2 | [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) | JavaScript | ⭐2858 | A headless browser written from scratch in Blood: HTML, Markdown, screenshots, P |
-| 3 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | — | ⭐2293 |  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI v |
-| 4 | [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) | HTML | ⭐1635 | Lossless Scaling is a versatile application for resizing images and videos witho |
-| 5 | [rysana-os/ftlc](https://github.com/rysana-os/ftlc) | C++ | ⭐1403 | FTLC is a C and C++ compiler |
-| 6 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | ⭐1085 | A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: n |
-| 7 | [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) | Python | ⭐1063 | Efficient KV-Cache & Fast-Weight Prefill for coding and language |
-| 8 | [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) | Swift | ⭐1033 | Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your ow |
-| 9 | [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) | Objective-C | ⭐912 |  |
-| 10 | [ashhart/HKV](https://github.com/ashhart/HKV) | Python | ⭐604 | HorizonKV |
+| 1 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | — | ⭐2613 |  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI v |
+| 2 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | ⭐1667 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 a |
+| 3 | [Lavenderbytreat/Lossless-Scaling-Desktop](https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop) | HTML | ⭐1043 | Lossless Scaling is a versatile application for resizing images and videos witho |
+| 4 | [andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot) | TypeScript | ⭐851 | An anime character built from code in Clay Engine |
+| 5 | [ashhart/HKV](https://github.com/ashhart/HKV) | Python | ⭐772 | HorizonKV |
+| 6 | [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) | Objective-C | ⭐675 | lara customization toolbox ported to the ANE kernel R/W exploit. |
+| 7 | [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | JavaScript | ⭐633 | Anti-slop and humanizer skill for every medium, in English, Indonesian and Manda |
+| 8 | [saieno/FF6-HD2D](https://github.com/saieno/FF6-HD2D) | — | ⭐584 | Unofficial HD-2D player for Final Fantasy VI on SNES. Windows and Linux download |
+| 9 | [EddizEge/nobody](https://github.com/EddizEge/nobody) | TypeScript | ⭐537 | A man who does not exist, drawn live in your browser. Pull his cheek, splash him |
+| 10 | [ashhart/Orbit](https://github.com/ashhart/Orbit) | Swift | ⭐388 | iOS app for controlling your fleet.   |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-28](records/2026-12-28.md) | User-fpj/-NSFW-AI-Image-Video-Generator | 2613 |
 | [2026-12-27](records/2026-12-27.md) | anomalyco/bloodshot | 3920 |
 | [2026-12-26](records/2026-12-26.md) | yetone/alma | 5931 |
 | [2026-12-25](records/2026-12-25.md) | yetone/alma | 4181 |
