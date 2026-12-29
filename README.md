@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-28
+## Latest: 2026-12-29
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator) | — | ⭐2613 |  2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI v |
-| 2 | [everettjf/PocketNT](https://github.com/everettjf/PocketNT) | C++ | ⭐1667 | Run Windows programs on Android without a virtual machine: ARM64 natively, x64 a |
-| 3 | [Lavenderbytreat/Lossless-Scaling-Desktop](https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop) | HTML | ⭐1043 | Lossless Scaling is a versatile application for resizing images and videos witho |
-| 4 | [andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot) | TypeScript | ⭐851 | An anime character built from code in Clay Engine |
-| 5 | [ashhart/HKV](https://github.com/ashhart/HKV) | Python | ⭐772 | HorizonKV |
-| 6 | [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) | Objective-C | ⭐675 | lara customization toolbox ported to the ANE kernel R/W exploit. |
-| 7 | [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | JavaScript | ⭐633 | Anti-slop and humanizer skill for every medium, in English, Indonesian and Manda |
-| 8 | [saieno/FF6-HD2D](https://github.com/saieno/FF6-HD2D) | — | ⭐584 | Unofficial HD-2D player for Final Fantasy VI on SNES. Windows and Linux download |
-| 9 | [EddizEge/nobody](https://github.com/EddizEge/nobody) | TypeScript | ⭐537 | A man who does not exist, drawn live in your browser. Pull his cheek, splash him |
-| 10 | [ashhart/Orbit](https://github.com/ashhart/Orbit) | Swift | ⭐388 | iOS app for controlling your fleet.   |
+| 1 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | ⭐1992 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatG |
+| 2 | [zhinea/tinydroid](https://github.com/zhinea/tinydroid) | C | ⭐1736 | An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, |
+| 3 | [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) | Kotlin | ⭐1244 | HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root |
+| 4 | [ApexAdmiralSwitch/Lossless-Scaling-Desktop](https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop) | HTML | ⭐1000 | Lossless Scaling is a versatile application for resizing images and videos witho |
+| 5 | [EddizEge/nobody](https://github.com/EddizEge/nobody) | TypeScript | ⭐830 | A man who does not exist, drawn live in your browser. Pull his cheek, splash him |
+| 6 | [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) | JavaScript | ⭐643 | Anti-slop and humanizer skill for every medium, in English, Indonesian and Manda |
+| 7 | [SandAI-org/MAGI-2](https://github.com/SandAI-org/MAGI-2) | Python | ⭐625 | Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V |
+| 8 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | ⭐553 |  |
+| 9 | [ashhart/Orbit](https://github.com/ashhart/Orbit) | Swift | ⭐433 | iOS app for controlling your fleet.   |
+| 10 | [SawellApp/Daily-H1B-Sponsorship-Positions-2027](https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027) | — | ⭐423 | US H-1B jobs · 113 postings mention sponsorship and 285 list employer history on |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2026-12-29](records/2026-12-29.md) | andrew-babo/gflow4ai | 1992 |
 | [2026-12-28](records/2026-12-28.md) | User-fpj/-NSFW-AI-Image-Video-Generator | 2613 |
 | [2026-12-27](records/2026-12-27.md) | anomalyco/bloodshot | 3920 |
 | [2026-12-26](records/2026-12-26.md) | yetone/alma | 5931 |
