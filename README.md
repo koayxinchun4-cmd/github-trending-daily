@@ -2,25 +2,26 @@
 
 > Auto-updated every day at 08:00 UTC. History preserved in `records/`.
 
-## Latest: 2026-12-31
+## Latest: 2027-01-01
 
 | # | Repo | Language | Stars | Description |
 |---|------|----------|-------|-------------|
-| 1 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Python | ⭐3554 | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit f |
-| 2 | [constantterm/gln](https://github.com/constantterm/gln) | Lean | ⭐2833 |  |
-| 3 | [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) | TypeScript | ⭐2152 | GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatG |
-| 4 | [Spynovastaple/Lossless-Scaling-Desktop](https://github.com/Spynovastaple/Lossless-Scaling-Desktop) | HTML | ⭐1155 | Lossless Scaling is a versatile application for resizing images and videos witho |
-| 5 | [AffPapa/Kaban](https://github.com/AffPapa/Kaban) | Swift | ⭐1020 | Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a sep |
-| 6 | [xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md) | — | ⭐965 | LOG IN, TURN ON, FREAK OUT |
-| 7 | [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) | Python | ⭐956 | 自然な乳揺れを、科学する。Natural Breast Motion Physics in Python |
-| 8 | [stlin256/paper-broadside](https://github.com/stlin256/paper-broadside) | JavaScript | ⭐936 | 岸舰导弹-向海军论文开炮！ / Paper Broadside · Open research evidence registry |
-| 9 | [34306/jinsb](https://github.com/34306/jinsb) | Assembly | ⭐811 | a random injection tool for sb and apps |
-| 10 | [s-kris/transfuse](https://github.com/s-kris/transfuse) | Python | ⭐683 | A 1.9 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collec |
+| 1 | [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) | Python | ⭐4969 | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit f |
+| 2 | [AffPapa/Kaban](https://github.com/AffPapa/Kaban) | Swift | ⭐1204 | Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a sep |
+| 3 | [34306/jinsb](https://github.com/34306/jinsb) | Assembly | ⭐1195 | a random injection tool for sb and apps |
+| 4 | [Spynovastaple/Lossless-Scaling-Desktop](https://github.com/Spynovastaple/Lossless-Scaling-Desktop) | HTML | ⭐1156 | Lossless Scaling is a versatile application for resizing images and videos witho |
+| 5 | [xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md) | — | ⭐1135 | LOG IN, TURN ON, FREAK OUT |
+| 6 | [destacalestari56/wan-motion-review](https://github.com/destacalestari56/wan-motion-review) | — | ⭐996 | Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com |
+| 7 | [Zefan-Cai/LastKV](https://github.com/Zefan-Cai/LastKV) | Python | ⭐877 |  |
+| 8 | [indahcajames65/wan-video-cost-comparison](https://github.com/indahcajames65/wan-video-cost-comparison) | HTML | ⭐861 | Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare  |
+| 9 | [yasirnoori/unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard) | CSS | ⭐843 | A Claude skill that turns a vibecoded dashboard into one that looks designed. |
+| 10 | [toyxyz/Anime-Character-AI-Guide](https://github.com/toyxyz/Anime-Character-AI-Guide) | HTML | ⭐721 | A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents. |
 
 ## Archive
 
 | Date | Top Repo | Stars Gained |
 |------|----------|-------------|
+| [2027-01-01](records/2027-01-01.md) | DeadInternetStudios/wet-pixels | 4969 |
 | [2026-12-31](records/2026-12-31.md) | DeadInternetStudios/wet-pixels | 3554 |
 | [2026-12-30](records/2026-12-30.md) | zhinea/tinydroid | 3379 |
 | [2026-12-29](records/2026-12-29.md) | andrew-babo/gflow4ai | 1992 |
